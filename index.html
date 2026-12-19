@@ -95,13 +95,27 @@ footer{text-align:center;color:#5d6068;font-size:.72rem;margin-top:40px}
   main{background:rgba(8,9,10,.72);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:26px 24px 18px;
     backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);max-width:460px}
 }
+.d-only{display:none}
+.brand .dname{font-weight:900;text-transform:uppercase;font-size:1.15rem;line-height:1.05;margin:0}
+@media (min-width:900px){
+  .m-only{display:none!important}
+  .d-only{display:block}
+  .brand .mark.d-only{display:grid}
+  .top{margin-bottom:30px}
+}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#FA7E1E"/><stop offset=".55" stop-color="#D62976"/><stop offset=".8" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs></svg>
 <main>
   <div class="top">
-    <div class="brand"><img class="avatar" src="img/avatar.png" width="88" height="88" alt=""></div>
+    <div class="brand"><img class="avatar m-only" src="img/avatar.png" width="88" height="88" alt="">
+      <div class="mark d-only" aria-hidden="true"><span></span></div>
+      <div class="d-only" aria-hidden="true">
+        <p class="dname">Just a Guy<br>Playing COD</p>
+        <p class="sub">Warzone &amp; MW4</p>
+      </div>
+    </div>
     <div class="watch">
       <span class="lbl">WATCH</span>
       <nav aria-label="Watch my clips">
@@ -111,7 +125,7 @@ footer{text-align:center;color:#5d6068;font-size:.72rem;margin-top:40px}
       </nav>
     </div>
   </div>
-  <div class="name-block"><h1>Just a Guy Playing COD</h1>
+  <div class="name-block m-only"><h1>Just a Guy Playing COD</h1>
     <p class="sub">Warzone &amp; MW4</p></div>
 
   <h2>My codes</h2>
