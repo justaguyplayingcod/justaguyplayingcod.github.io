@@ -57,36 +57,57 @@ a.btn.primary .meta,a.btn.primary .go{color:#3a3300}
   padding:3px 9px;border-radius:6px;font-size:.9rem;letter-spacing:.04em;white-space:nowrap
 }
 .disclose{color:var(--muted);font-size:.72rem;margin:4px 2px 0;line-height:1.45}
+
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:30px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .mark{width:46px;height:46px;margin:0;border-width:2px;flex:none}
+.brand .mark::before{width:2px;height:58px}
+.brand .mark::after{width:58px;height:2px}
+.brand .mark span{width:6px;height:6px;box-shadow:0 0 0 6px var(--bg)}
+.brand h1{font-size:1.15rem;line-height:1.05}
+.brand .sub{font-size:.8rem;margin-top:4px}
+.watch{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 8px 9px}
+.watch .lbl{display:block;font-size:.6rem;letter-spacing:.16em;color:var(--muted);text-align:center;margin:0 0 6px}
+.watch nav{display:flex;gap:6px}
+.watch a{width:40px;height:40px;display:grid;place-items:center;border-radius:9px;background:#0f1013;border:1px solid var(--line);
+  color:var(--text);text-decoration:none;font-weight:900;font-size:.78rem;transition:border-color .12s,transform .12s}
+.watch a:hover{border-color:var(--yellow);transform:translateY(-1px)}
+.watch a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.watch a.tt{background:var(--yellow);color:#111;border-color:var(--yellow)}
+a.btn .left{display:flex;flex-direction:column}
+.soon{color:var(--muted);font-size:.85rem;text-align:center;padding:22px;border:1px dashed var(--line);border-radius:12px}
 footer{text-align:center;color:#5d6068;font-size:.72rem;margin-top:40px}
 </style>
 </head>
 <body>
 <main>
-  <header>
-    <div class="mark" aria-hidden="true"><span></span></div>
-    <h1>Just a Guy<br>Playing COD</h1>
-    <p class="sub">Warzone &amp; MW4 Clips</p>
-    <p class="tag">New clip every day</p>
-  </header>
+  <div class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true"><span></span></div>
+      <div>
+        <h1>Just a Guy<br>Playing COD</h1>
+        <p class="sub">Warzone &amp; MW4</p>
+      </div>
+    </div>
+    <div class="watch">
+      <span class="lbl">WATCH</span>
+      <nav aria-label="Watch my clips">
+        <a class="tt" href="https://www.tiktok.com/@just_a_guy_playing_cod" rel="noopener" aria-label="TikTok @just_a_guy_playing_cod">TT</a>
+        <a href="https://www.youtube.com/@justaguyplayingcod" rel="noopener" aria-label="YouTube @justaguyplayingcod">YT</a>
+        <a href="https://www.instagram.com/just_a_guy_playing_cod" rel="noopener" aria-label="Instagram @just_a_guy_playing_cod">IG</a>
+      </nav>
+    </div>
+  </div>
 
-  <h2>Watch</h2>
-  <a class="btn primary" href="https://www.tiktok.com/@just_a_guy_playing_cod" rel="noopener">
-    <span><span class="name">TikTok</span><span class="meta">@just_a_guy_playing_cod</span></span><span class="go" aria-hidden="true">→</span>
+  <h2>My codes</h2>
+  <!-- CODES: one <a class="btn"> per sponsor, best one first. Remove .soon when the first code is added. -->
+  <!--
+  <a class="btn primary" href="https://www.dubby.gg/" rel="noopener sponsored">
+    <span class="left"><span class="name">Dubby Energy</span><span class="meta">Save with my code</span></span><span class="code">CODE</span>
   </a>
-  <a class="btn" href="https://www.youtube.com/@justaguyplayingcod" rel="noopener">
-    <span><span class="name">YouTube</span><span class="meta">@justaguyplayingcod</span></span><span class="go" aria-hidden="true">→</span>
-  </a>
-  <a class="btn" href="https://www.instagram.com/just_a_guy_playing_cod" rel="noopener">
-    <span><span class="name">Instagram</span><span class="meta">@just_a_guy_playing_cod</span></span><span class="go" aria-hidden="true">→</span>
-  </a>
-
-  <!-- SPONSORS: add once the code is set up in goaffpro.
-  <h2>Codes</h2>
-  <a class="btn" href="https://www.dubby.gg/" rel="noopener sponsored">
-    <span><span class="name">Dubby Energy</span><span class="meta">Save with my code</span></span><span class="code">CODE</span>
-  </a>
-  <p class="disclose">Affiliate links: I earn a commission when you use my code.</p>
   -->
+  <p class="soon">Sponsor codes coming soon</p>
+  <p class="disclose">Some links are affiliate links: I may earn a commission at no cost to you.</p>
 
   <footer>Just a Guy Playing COD</footer>
 </main>
