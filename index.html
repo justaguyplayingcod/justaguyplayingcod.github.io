@@ -8,6 +8,10 @@
 <meta property="og:title" content="Just a Guy Playing COD">
 <meta property="og:description" content="Warzone and MW4 clips. Links, codes and where to watch.">
 <meta property="og:url" content="https://justaguyplayingcod.com/">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/avatar.png">
+<meta property="og:image" content="https://justaguyplayingcod.com/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c0d0f">
 <style>
 @font-face{font-family:"Poppins";font-weight:900;src:url(fonts/Poppins-Black.ttf) format("truetype");font-display:swap}
@@ -58,7 +62,10 @@ a.btn.primary .meta,a.btn.primary .go{color:#3a3300}
 }
 .disclose{color:var(--muted);font-size:.72rem;margin:4px 2px 0;line-height:1.45}
 
-.top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:30px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+.name-block{margin-bottom:28px}
+.name-block h1{font-size:clamp(1.35rem,6.2vw,1.7rem);line-height:1.05}
+.name-block .sub{margin-top:5px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
 .brand .mark{width:46px;height:46px;margin:0;border-width:2px;flex:none}
 .brand .mark::before{width:2px;height:58px}
@@ -66,6 +73,7 @@ a.btn.primary .meta,a.btn.primary .go{color:#3a3300}
 .brand .mark span{width:6px;height:6px;box-shadow:0 0 0 6px var(--bg)}
 .brand h1{font-size:1.15rem;line-height:1.05}
 .brand .sub{font-size:.8rem;margin-top:4px}
+.avatar{width:88px;height:88px;border-radius:50%;flex:none;display:block;box-shadow:0 4px 14px rgba(0,0,0,.5)}
 .watch{flex:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 8px 9px}
 .watch .lbl{display:block;font-size:.6rem;letter-spacing:.16em;color:var(--muted);text-align:center;margin:0 0 6px}
 .watch nav{display:flex;gap:6px}
@@ -88,13 +96,7 @@ footer{text-align:center;color:#5d6068;font-size:.72rem;margin-top:40px}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="igGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#FA7E1E"/><stop offset=".55" stop-color="#D62976"/><stop offset=".8" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs></svg>
 <main>
   <div class="top">
-    <div class="brand">
-      <div class="mark" aria-hidden="true"><span></span></div>
-      <div>
-        <h1>Just a Guy<br>Playing COD</h1>
-        <p class="sub">Warzone &amp; MW4</p>
-      </div>
-    </div>
+    <div class="brand"><img class="avatar" src="img/avatar.png" width="88" height="88" alt=""></div>
     <div class="watch">
       <span class="lbl">WATCH</span>
       <nav aria-label="Watch my clips">
@@ -104,6 +106,8 @@ footer{text-align:center;color:#5d6068;font-size:.72rem;margin-top:40px}
       </nav>
     </div>
   </div>
+  <div class="name-block"><h1>Just a Guy Playing COD</h1>
+    <p class="sub">Warzone &amp; MW4</p></div>
 
   <h2>My codes</h2>
   <!-- CODES: one <a class="btn"> per sponsor, best one first. Remove .soon when the first code is added. -->
